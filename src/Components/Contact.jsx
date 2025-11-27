@@ -25,7 +25,10 @@ const Contact = () => {
         <section id='contact' className='bg-[#0A0F1F] pb-20'>
             <div className={`container mx-auto px-[5%] grid grid-cols-1 lg:grid-cols-2`}>
                 <div>
-                    <h4 className='words text-3xl pt-25 pb-10' data-aos="fade-down">DO YOU HAVE A PROJECT TO<br />DISCUSS .?</h4>
+                    <h4 className='words sm:text-xl lg:text-3xl  pt-[25px] pb-10' data-aos="fade-down">
+  DO YOU HAVE A PROJECT TO<br />DISCUSS?
+</h4>
+
                     <div className="flex items-center gap-3 text-white text-3xl" data-aos="fade-down">
                         <span>Get In Touch</span>
                         <RiMessage2Line />

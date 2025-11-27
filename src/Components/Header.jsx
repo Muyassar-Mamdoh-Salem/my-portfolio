@@ -43,11 +43,11 @@ const Header = () => {
                                     Web Developer
                                 </span>
                             </div>
-                            <p className='text-white mb-5'>Passion Creating Beautiful And Resbonsive Design</p>
+                            <p className='text-white mb-5'>Passion Creating Beautiful And Responsive Design</p>
                             <div className="flex flex-wrap gap-5">
-                                <button onClick={() => setOpencv(true)} className="text-[#4A90E2] border-2 shadow-2xl shadow-[#4A90E2] border-[#4A90E2] hover:text-[#FF6F91] hover:border-[#FF6F91] hover:shadow-[#FF6F91] py-3 px-10 transition duration-500 cursor-pointer rounded-3xl">Veiw CV</button>
+                                <button onClick={() => setOpencv(true)} className="text-[#4A90E2] border-2 shadow-2xl shadow-[#4A90E2] border-[#4A90E2] hover:text-[#FF6F91] hover:border-[#FF6F91] hover:shadow-[#FF6F91] py-3 px-10 transition duration-500 cursor-pointer rounded-3xl">View CV</button>
                                 <a href={Cvv} download="Muyassar-Mamdoh-FrontEnd.pdf">
-                                    <button className="text-[#FF6F91] border-2 shadow-2xl shadow-[#FF6F91] border-[#FF6F91] hover:text-[#4A90E2] hover:border-[#4A90E2] hover:shadow-[#4A90E2] py-3 px-10 transition duration-500 cursor-pointer rounded-3xl">Dowenload CV</button>
+                                    <button className="text-[#FF6F91] border-2 shadow-2xl shadow-[#FF6F91] border-[#FF6F91] hover:text-[#4A90E2] hover:border-[#4A90E2] hover:shadow-[#4A90E2] py-3 px-10 transition duration-500 cursor-pointer rounded-3xl">Download CV</button>
                                 </a>
                             </div>
                         </div>
